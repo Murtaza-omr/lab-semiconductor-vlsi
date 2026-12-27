@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this lab, please cite it as below."
+title: "LAB 39 — Semiconductor Devices & VLSI Engineering Lab"
+abstract: "Interactive bilingual university lab: silicon doping and Fermi level, PN junction and diode, BJT, square-law MOSFET with body effect and subthreshold slope, CMOS inverter switching voltage/power/delay, interconnect/repeaters/wafer yield/Dennard scaling, and strict diode I-V CSV ln(I) fitting extracting n and Is. Educational labelled simplified analytical models with documented limits; not production chip/VLSI design, fabrication, process qualification, or code compliance."
+authors:
+  - name: "Mortada"
+    alias: "Developer Mortada / المطور مرتضى"
+version: "1.0.0"
+date-released: "2026-12-27"
+url: "https://murtaza-omr.github.io/lab-semiconductor-vlsi/"
+repository-code: "https://github.com/Murtaza-omr/lab-semiconductor-vlsi"
+license: MIT
+keywords:
+  - semiconductor devices
+  - VLSI
+  - silicon doping Fermi level
+  - PN junction diode
+  - BJT MOSFET CMOS inverter
+  - interconnect yield Dennard scaling
+  - MURTAZA ENGINEERING & TECHNOLOGY LABS
